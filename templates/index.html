@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sistem Pakar Penyakit Jantung (Flask)</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 720px; margin: 2rem auto; padding: 0 1rem; }
+    h1 { color: #c0392b; }
+    pre { background: #f4f4f4; padding: 1rem; border-radius: 8px; overflow: auto; }
+    a { color: #2980b9; }
+  </style>
+</head>
+<body>
+  <h1>Sistem Pakar Penyakit Jantung</h1>
+  <p>Frontend utama disarankan memakai <strong>Streamlit</strong>: <code>streamlit run app.py</code></p>
+  <p>Flask menyediakan API REST:</p>
+  <ul>
+    <li><code>POST /api/diagnose</code> — body JSON sama field form konsultasi</li>
+    <li><code>GET /api/history</code></li>
+    <li><code>GET /api/rules</code></li>
+  </ul>
+  <p>Contoh body JSON:</p>
+  <pre>{
+  "usia": 55, "sex": "Laki-laki", "cp": "Typical Angina",
+  "trestbps": 140, "chol": 250, "fbs": true,
+  "restecg": "Abnormal ST-T", "thalach": 110,
+  "exang": true, "oldpeak": 2.5, "slope": "Flat",
+  "merokok": true, "obesitas": false,
+  "riwayat_keluarga": true, "diabetes": false, "olahraga_rutin": false
+}</pre>
+  <p><a href="https://www.kaggle.com/datasets/jumainzulkaidah/data-penyakit-jantung">Dataset Kaggle</a></p>
+</body>
+</html>

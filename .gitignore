@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Data runtime (riwayat pasien — jangan di-commit)
+data/riwayat_konsultasi.json
+
+# Model hasil training (bisa di-generate ulang)
+models/*.joblib
+
+# Environment & secrets
+.env
+*.env
+
+# Logs
+*.log
