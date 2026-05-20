@@ -78,3 +78,19 @@ Sample data sudah tersedia di `data/heart_disease_sample.csv` untuk uji coba.
 ## Catatan akademik
 
 Sistem ini untuk **penelitian / tugas kuliah**. Hasil diagnosa bukan pengganti pemeriksaan dokter.
+
+## Push ke GitHub
+
+Repositori Git lokal sudah diinisialisasi. Untuk menghubungkan ke GitHub:
+
+1. Buat repository baru di [github.com/new](https://github.com/new) (nama misalnya `apk-penyakit-jantung`, **tanpa** README/gitignore — sudah ada di lokal).
+2. Jalankan di folder proyek (ganti `USERNAME` dan nama repo):
+
+```powershell
+cd "d:\semester 6\apk_penyakitjantung"
+git remote add origin https://github.com/USERNAME/apk-penyakit-jantung.git
+git branch -M main
+git push -u origin main
+```
+
+Setelah push, clone di komputer lain: `git clone https://github.com/USERNAME/apk-penyakit-jantung.git`
