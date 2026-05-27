@@ -1,10 +1,11 @@
-"""Penyimpanan riwayat konsultasi (JSON lokal)."""
+"""Penyimpanan riwayat konsultasi lokal."""
 
 import json
 from datetime import datetime
 from pathlib import Path
 
-HISTORY_FILE = Path(__file__).resolve().parent.parent / "data" / "riwayat_konsultasi.json"
+ROOT = Path(__file__).resolve().parent.parent
+HISTORY_FILE = ROOT / "data" / "riwayat_konsultasi.json"
 
 
 def _ensure_file():
@@ -29,8 +30,8 @@ def save_consultation(result: dict) -> dict:
         "label": result["diagnosis_utama"]["label"],
         "input_ringkas": {
             "usia": result["input"].get("usia"),
-            "sex": result["input"].get("sex"),
-            "cp": result["input"].get("cp"),
+            "jenis_kelamin": result["input"].get("jenis_kelamin"),
+            "jenis_nyeri_dada": result["input"].get("jenis_nyeri_dada"),
         },
         "detail": result,
     }
